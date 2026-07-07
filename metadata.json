@@ -1,0 +1,6 @@
+{
+  "name": "NextServe - Local Service Marketplace PWA",
+  "description": "NextForge Technologies enterprise offline-first PWA marketplace connecting customers with nearby independent service providers with AI search, zero commission, real-time request engine, and multi-role portal.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
